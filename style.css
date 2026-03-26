@@ -1,0 +1,85 @@
+body{
+	background-color: #210000;
+	color: floralwhite;
+	font-family: arial;
+	margin-left: 100px;
+	margin-right: 100px;
+  }
+	/* Add a black background color to the top navigation */
+.topnav {
+  background-color: black;
+  overflow: hidden;
+}
+
+/* Style the links inside the navigation bar */
+.topnav a {
+  float: left;
+  color: #280423;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: floralwhite;
+  font-size: 17px;
+}
+
+/* Change the color of links on hover */
+.topnav a:hover {
+  background-color: black;
+  color:floralwhite ;
+}
+
+/* Add a color to the active/current link */
+.topnav a.active {
+  background-color: #280423;
+  color: floralwhite;
+}
+
+table{
+  background-color:black;
+  border-radius: 8px;
+
+}
+.box {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 30px; /* controls space BETWEEN boxes */
+  padding: 20px; /* space around the whole grid */
+}
+
+.inside-box {
+  background-color: black;
+  border-radius: 5px;
+  padding: 10px;
+  text-align: left;
+  font-size: medium;
+  width: 100%; /* let grid handle width */
+}
+
+.inside-box:hover {
+  transform: scale(1.05);
+}
+
+.inside1-box {
+  background-color: #390a27;
+  border-radius: 5px;
+  padding: 10px;
+  text-align: center;
+  font-size: medium;
+  width: 100%; /* avoid fixed 1500px */
+}
+
+.inside1-box:hover {
+  transform: scale(1.05);
+}
+.moving-text {
+  position: relative;
+  animation: moveText 5s linear infinite;
+}
+
+@keyframes moveText {
+  0% {
+    left: -100%;
+  }
+  100% {
+    left: 100%;
+  }
+}
